@@ -1,0 +1,85 @@
+body {
+    background-color: #FFEED6;
+}
+
+nav {
+    background-color: rgba(4, 70, 79, .9);
+
+    a {
+        color: #CF8A72;
+    }
+
+    .navbar-toggler {
+        color: #CF8A72;
+        border-color: #CF8A72;
+    }
+    .navbar-toggler-icon {
+        color: #CF8A72;
+        background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(207, 133, 114, 1)' stroke-width='1' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+
+        
+    }
+}
+
+.navbar-brand, .navbar-brand:hover, .navbar-brand:active, .navbar-brand:focus {
+        color: #CF8A72;
+         font-family: "Montserrat", sans-serif;
+        font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #CF8A72;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+     
+}
+.nav-link:hover, .nav-link:focus {
+    color: #fecfc0;
+   
+   
+
+}
+
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: #fecfc0;
+
+}
+
+header {
+    .container {
+        min-height: 100vh;
+    }
+    p {
+        font-family: "Montserrat", sans-serif;
+        font-size: 40px;
+        font-weight: 400;
+        color: #004464;
+
+        span {
+            font-weight: 700;
+        }
+    }
+
+    .btn-outline-primary {
+        border-color: #004464;
+        color: #004464;
+        font-family: "Montserrat", sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+    .btn:hover {
+        background-color: #CF8A72;
+        border-color: #004464;
+        color: #004464;
+    }
+
+    :not(.btn-check)+.btn:active {
+        background-color: #004464;
+        color: #CF8A72;
+        border-color: #CF8A72;
+    }
+}
+
